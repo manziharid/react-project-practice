@@ -8,10 +8,13 @@ export default function Header() {
     const [count, setCount] = useState(0);
     const [todos, setTodos] = useState([]);
     const [input, setInput] = useState("");
+
+    let nextId = count + 1
+    setCount(nextId)
     
     const addTodo = () => {
         if(input.trim()){
-            setTodos([...todos, {id: setCount(count + 1), text:input, completed: false}])
+            setTodos([...todos, {id: nextId, text:input, completed: false}])
             setInput("")
         }
     }
@@ -60,7 +63,7 @@ export default function Header() {
             </div>
         </div> */}
              <ul>
-                todos.map((todo)=>{
+                todos.map((todo) => (
                     <li
                         key ={todo.id}
                         >
@@ -68,18 +71,18 @@ export default function Header() {
                               checked = {todo.completed}
                               onChange = {()=> setTodos(
 
-                                todos.map((t)=>{
+                                todos.map((t)=>(
                                     t.id === !todo.id ? {...t, completed : !t.completed }: t
 
-                                })
+                                ))
                               )}
                             />
                             <span
                             className={`flex-grow ${todo.completed ? "lign-through text-gray-300" : "text-gray-500"}`}
                             >{todo.text}</span>
-                            <Trash  onClick = {() => setTodos()}/>
+                            <Trash  onClick = {() => setTodos(todos.filter((t)=> t.id !== todo.id))}/>
                     </li>
-                })
+                ))
              </ul>
         </div>
     );
