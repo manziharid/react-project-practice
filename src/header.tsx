@@ -1,16 +1,16 @@
 
 import { useState } from "react";
-import { PlusCircle } from "lucide-react";
+import { PlusCircle, Trash} from "lucide-react";
 
 
 export default function Header() {
 
-    }
+    
 
     return (
         <div>
             <div className="flex items-center justify-center flex-col gap-6">
-                <h5 className="text-9xl font-bold text-gray-200 tracking-tight select-none pt-5">todos</h5>
+                <h5 className="text-9xl font-bold text-gray-300 tracking-tight select-none pt-5">todos</h5>
             </div>
             <div className="flex items-center justify-center">
                 <div className="flex items-center w-[595px] h-[50px] px-5 rounded-full shadow-lg border border-gray-100">
@@ -24,6 +24,28 @@ export default function Header() {
 
                 </div>
             </div>
+             
+             {/* <div className="flex justify-center mt-8">
+        <div className="w-[595px]">
+        
+                    <div  className="flex items-center justify-between py-3">
+                        <div className="flex items-center gap-4">
+                            <input type="checkbox" className="w-4 h-4 cursor-pointer" />
+
+                        </div>
+
+                        <button
+                            
+                            className="text-red-800 hover:text-red-600"
+                        >
+                            <Trash strokeWidth={1} nonScalingStroke />
+                        </button>
+
+                    </div>
+                
+
+            </div>
+        </div> */}
         </div>
     );
 }
