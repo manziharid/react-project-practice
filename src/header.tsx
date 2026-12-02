@@ -4,8 +4,17 @@ import { PlusCircle, Trash} from "lucide-react";
 
 
 export default function Header() {
-
     
+    const [count, setCount] = useState(0);
+    const [todos, setTodos] = useState([]);
+    const [input, setInput] = useState("");
+    
+    const addTodo = () => {
+        if(input.trim()){
+            setTodos([...todos, {id: setCount(count + 1), text:input, completed: false}])
+            setInput("")
+        }
+    }
 
     return (
         <div>
@@ -14,12 +23,16 @@ export default function Header() {
             </div>
             <div className="flex items-center justify-center">
                 <div className="flex items-center w-[595px] h-[50px] px-5 rounded-full shadow-lg border border-gray-100">
-                    <input type="text" placeholder="Add todo..."  
+                    <input type="text" 
+                       
+                       value = {input}
+                       onChange ={(e) => setInput(e.target.value)}
+                      placeholder="Add todo..."  
                         className="w-full outline-none"
                     />
 
                     <button >
-                        <PlusCircle className="text-teal-700" />
+                        <PlusCircle className="text-teal-700" onClick = {addTodo} />
                     </button>
 
                 </div>
@@ -46,6 +59,28 @@ export default function Header() {
 
             </div>
         </div> */}
+             <ul>
+                todos.map((todo)=>{
+                    <li
+                        key ={todo.id}
+                        >
+                            <input type="checkbox" 
+                              checked = {todo.completed}
+                              onChange = {()=> setTodos(
+
+                                todos.map((t)=>{
+                                    t.id === !todo.id ? {...t, completed : !t.completed }: t
+
+                                })
+                              )}
+                            />
+                            <span
+                            className={`flex-grow ${todo.completed ? "lign-through text-gray-300" : "text-gray-500"}`}
+                            >{todo.text}</span>
+                            <Trash  onClick = {() => setTodos()}/>
+                    </li>
+                })
+             </ul>
         </div>
     );
 }
