@@ -31,10 +31,10 @@ export default function Body() {
                     {input}
                 </div>
 
-                <div className="grid grid-cols-[400px_100px] h-[420px]">
+                <div className="grid grid-cols-[400px_100px] h-[420px] border-b border-r border-black">
 
                     
-                    <div className="grid grid-cols-3 gap-2">
+                    <div className="grid grid-cols-3 gap-2 border-b border-r border-black">
 
                         <Button onClick={handleClear} value="AC" />
                         <Button value="+/-" />
@@ -60,7 +60,7 @@ export default function Body() {
 
                     </div>
 
-                
+                 
                     <div className="bg-orange-500 flex flex-col gap-2">
 
                         <Operation sign="+" onClick={() => handleButtonClick("+")} />
