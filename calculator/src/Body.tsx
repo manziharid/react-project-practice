@@ -55,7 +55,7 @@ export default function Body() {
                         <Button onClick={() => handleButtonClick("8")} value={8} />
                         <Button onClick={() => handleButtonClick("9")} value={9} />
 
-                        <Button onClick={() => handleButtonClick("0")} value={0} />
+                        <Button onClick={() => handleButtonClick("0")} value={0} width="16"/>
                         <Button onClick={() => handleButtonClick(".")} value="." />
 
                     </div>
