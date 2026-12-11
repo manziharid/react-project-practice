@@ -12,7 +12,8 @@ return (
             <div className="shadow-xl rounded-xl bg-[#1F3B9B] px-3 py-1 ">
                 <a href=""className="flex gap-2 text-white">
                     <Astroid strokeWidth={1.5} nonScalingStroke className="w-5 h-5 "/>
-                    <span className="font-medium whitespace-nowrap">Upgrade</span>
+                    <span className="font-medium whitespace-nowrap">Upgrade--</span>
+                    <span className="font-medium whitespace-nowrap">Upgrade--</span>
                 </a>
             </div>
             <div>
