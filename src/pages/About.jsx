@@ -1,12 +1,11 @@
 import Image from "/src/image/home-img.png";
-import  Header from "./Header.jsx";
 import  Footer from  "./footer.jsx";
 
 
 export default function About(){
     return(
         <>
-        <Header />
+        
 
            <div
                  style={{ backgroundImage: `url(${Image})` }}

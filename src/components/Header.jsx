@@ -1,7 +1,8 @@
 import { Link } from "react-router-dom";
-
 export default function Header() {
   return (
+    <>
+    <Outlet />
     <header className="flex items-center justify-between w-full px-10 py-5 h-[85px]">
       <Link to="/" className="font-extrabold text-2xl tracking-tight text-black">
         #VANLIFE
@@ -15,5 +16,6 @@ export default function Header() {
         </Link>
       </nav>
     </header>
+    </>
   );
 }
