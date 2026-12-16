@@ -4,6 +4,7 @@ import Home from "./pages/Home.jsx";
 import Footer from "./pages/footer.jsx";
 import About from "./pages/About.jsx";
 import Vans from "./pages/Vans.jsx";
+import VansDetail from "./pages/vansDetail.jsx";
 
 
 export default function App() {
@@ -16,6 +17,7 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
           <Route path="/vans" element={<Vans />} />
+          <Route path="/vans:id" element ={<VansDetail />} />
         </Routes>
       </main>
     </BrowserRouter>

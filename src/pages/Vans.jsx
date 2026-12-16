@@ -1,6 +1,7 @@
 import Header from './Header';
 import React from "react"
 import  '../server.js'
+import { Link } from "react-router-dom";
 
 
 
@@ -14,12 +15,14 @@ export default function Vans(){
 
     const vanElements = vans.map(van=> (
         <div key={van.id} className="">
+            <Link to={`/vans/${van.id}`}>
             <img src={van.imageUrl} />
             <div>
             <h3  className="font-bold text-3xl">{van.name}</h3>
             <p>${van.price}<span>/day</span></p>
             </div>
              <i className={`van-type ${van.type} selected`}>{van.type}</i>
+             </Link>
         </div>
     ))
     return(
