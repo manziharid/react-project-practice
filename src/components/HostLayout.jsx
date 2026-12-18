@@ -1,14 +1,16 @@
 
 import  React  from "react";
-import { Link, Outlet } from "react-router-dom"
+import { NavLink , Outlet } from "react-router-dom"
 
 export default function HostLayout(){
     return (
         <>
         <nav className="flex gap-4 style-none">
-            <Link to="/host">Dashboard</Link>
-            <Link to="/host/income">Income</Link>
-            <Link to="/host/reviews">Reviews</Link>
+            <NavLink to="/host className={({isActive})=> isActive ? "font-bold text-red-700 tracking-tight" : "hover:underline hover:text-black"}">Dashboard</NavLink>
+
+            <NavLink to="/host/income className={({isActive})=> isActive ? "font-bold text-red-700 tracking-tight" : "hover:underline hover:text-black"}">Income</NavLink>
+
+            <NavLink to="/host/reviews className={({isActive})=> isActive ? "font-bold text-red-700 tracking-tight" : "hover:underline hover:text-black"}">Reviews</NavLink>
         </nav>
          <Outlet />
         </>
