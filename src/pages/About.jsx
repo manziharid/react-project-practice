@@ -1,18 +1,15 @@
 import Image from "/src/image/home-img.png";
-import  Footer from  "./footer.jsx";
-
 
 export default function About(){
     return(
         <>
         
-
            <div
-                 style={{ backgroundImage: `url(${Image})` }}
-                 className="h-[246px] w-full bg-cover bg-center bg-no-repeat">
+                style={{ backgroundImage: `url(${Image})` }}
+                className="h-[246px] w-full bg-cover bg-center bg-no-repeat">
                  
-               </div>
-               <div>
+             </div>
+            <div>
                     <div className="bg-[#FFF7ED] text-[#161616] antialiased">
                     <div className="max-w-xl mx-auto px-6 py-10">
 
@@ -52,7 +49,7 @@ export default function About(){
                     </div>
                     </div>
                </div>
-               < Footer />
+            
         </>
     )
 }

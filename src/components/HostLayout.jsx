@@ -1,0 +1,16 @@
+
+import  React  from "react";
+import { Link, Outlet } from "react-router-dom"
+
+export default function HostLayout(){
+    return (
+        <>
+        <nav className="flex gap-4 style-none">
+            <Link to="/host">Dashboard</Link>
+            <Link to="/host/income">Income</Link>
+            <Link to="/host/reviews">Reviews</Link>
+        </nav>
+         <Outlet />
+        </>
+    )
+}
